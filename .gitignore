@@ -1,0 +1,59 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native
+.expo/
+.expo-shared/
+*.jsbundle
+
+# Android build artifacts
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/index.android.bundle
+android/app/src/main/assets/images/
+
+# Gradle wrapper jar (binary — regenerated via `gradle wrapper`)
+# Keep gradlew and gradlew.bat scripts but not the jar
+# Uncomment below if you prefer to NOT commit the jar:
+# android/gradle/wrapper/gradle-wrapper.jar
+
+# Android keystore (NEVER commit release keystores)
+android/app/release.keystore
+*.keystore
+!android/app/debug.keystore
+
+# iOS (not building iOS but keep clean)
+ios/Pods/
+ios/build/
+*.xcworkspace
+
+# Metro bundler cache
+.metro-health-check*
+.metro-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Env files (never commit secrets)
+.env
+.env.local
+.env.production
+
+# Buck / Watchman
+.buckd/
+.watchmanconfig
+buck-out/

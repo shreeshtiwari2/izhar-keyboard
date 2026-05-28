@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider paths for Izhar sticker sharing.
+    Sticker images are stored in the app's internal files directory
+    (context.filesDir) under a "stickers/" subdirectory.
+    The FileProvider will serve URIs like:
+        content://com.izhar.keyboard.fileprovider/stickers/namaste.webp
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internal app storage: covers files saved to context.filesDir/stickers/ -->
+    <files-path
+        name="stickers"
+        path="stickers/" />
+
+    <!-- Cache storage: covers stickers downloaded to context.cacheDir/stickers/ -->
+    <cache-path
+        name="sticker_cache"
+        path="stickers/" />
+</paths>
